@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2><h2>
+
+    <p id="date_display"></p>
+    <hr>
+    <p id="loop_display"></p>
+    <hr>
+    <p id="round_display"></p>
+
+    <script>
+        // 1. Current Date Method
+        var today = new Date();
+        document.getElementById("date_display").innerHTML = "<b>Current Date:</b> " + today;
+
+        // 2. The Loop (Printing a set of random numbers)
+        var text = "<b>Random Set:</b><br>";
+        for (var i = 1; i <= 5; i++) {
+            var randomNum = Math.random() * 100;
+            text += "Number " + i + ": " + randomNum + "<br>";
+        }
+        document.getElementById("loop_display").innerHTML = text;
+
+        // 3. Rounded Random Number Method
+        var rawNumber = Math.random() * 50;
+        var rounded = Math.round(rawNumber);
+        document.getElementById("round_display").innerHTML = 
+            "<b>Original:</b> " + rawNumber + "<br><b>Rounded Value:</b> " + rounded;
+            
+    </script>
+ 
+</body>
+</html>
